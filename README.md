@@ -1,6 +1,7 @@
 # Part2-subtask-1
 
 *What is Morse code*
+
 Morse code is a telecommunications method that encodes text as standardized sequences of two signal durations: short signals called _dots_ or _dits_, and long signals called _dashes_ or _dahs_. Each letter, number, and punctuation mark has its own unique pattern of dots and dashes. It can be sent as sound, light, or electrical pulses, and doesn’t require the internet — just timing.
 Source: https://en.wikipedia.org/wiki/Morse_code | https://www.geeksforgeeks.org/morse-code-tutorial/ 06ab6edd0715
 
